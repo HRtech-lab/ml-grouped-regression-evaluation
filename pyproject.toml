@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ml-grouped-regression-evaluation"
+version = "0.1.0"
+description = "Compare paired out-of-fold regression predictions by independent group"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+grouped-regression = "grouped_regression.cli:main"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
